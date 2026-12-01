@@ -8,8 +8,6 @@ choice = input("Choose :")
 match choice :
     case "+":
         print(round(N1+N2,2))
-    case "+":
-            print(round(N1+N2,2))
     case "-":
             print(round(N1-N2,2))
     case "*":
