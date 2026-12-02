@@ -18,6 +18,6 @@ match choice :
             print(round(N1%N2,2))
     case "^2":
             print(round(N1**N2,2))
-    case "-":
+    case _  :
             print("Invalid Choice")
    
