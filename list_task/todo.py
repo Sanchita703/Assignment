@@ -8,7 +8,7 @@ print(tasks)
 print(f"You have {len(tasks)} tasks.")
 
 number = int(input("Done with task number: "))
-done = tasks.pop(number - 1)
+done = tasks.pop(number -1)
 
 print("Completed task:", done)
 print("Remaining tasks:", tasks)
