@@ -11,7 +11,8 @@ print(f"Second task: {tasks[1]}")
 print(f"Third task: {tasks[2]}")
 
 number = int(input("Done with task number: "))
-done = tasks.pop(number -1)
+done = tasks.pop(number-1)
+
 
 print(f"Completed task:{done}")
 print(f"Remaining tasks:{tasks}")
