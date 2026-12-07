@@ -13,3 +13,7 @@ print(chart[0])
 print(chart[1])
 print(chart[2])
 
+
+print(f"Empty seat in chart 1:{chart[0].count("Empty")}")
+print(f"Empty seat in chart 2:{chart[1].count("Empty")}")
+print(f"Empty seat in chart 3:{chart[1].count("Empty")}")
