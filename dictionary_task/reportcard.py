@@ -5,7 +5,7 @@ e = int(input("English: "))
 
 marks = {"Maths": m, "Science": s,
 
-         "English": e}
+         "Etenglish": e}
 
 report = {"name": name, "marks": marks}
 total =sum(marks.values())
